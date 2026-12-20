@@ -319,3 +319,4 @@
 1317,REVIEW,AUTO_REVIEW_OFFSET_DUPLICATE_SOURCE,HEAVY,자동 Review Offset 중복 적용 감지,당일 Review Offset 적용 이력에서 동일한 검사 결과 파일을 확인하고 중복 원인을 조치한 후 ALARM RESET 및 자동운전을 다시 시작하십시오,
 1318,PROTECT_WINDOW,PROTECT_WINDOW_RETRY_EXHAUSTED,LIGHT,보호 윈도우 교체 재시도 한도 초과,Stage Tray Count가 Recipe Max Process Count 이상으로 반복 수신되었습니다. 보호윈도우 교체 상태와 Tray Count를 확인한 후 알람을 해제하십시오,
 1319,OPTIC,OPTIC_ALIVE_TIMEOUT,LIGHT,OPTIC ALIVE ALARM - W4000 동일값 10초 이상 수신,Optic PC 통신과 W4000의 1초 ON/OFF 전환을 확인한 후 ALARM RESET 하십시오.,
+1320,OPTIC,OPTIC_EQ_RUN_UNABLE,LIGHT,OPTIC EQ RUN ABLE - AUTO 운전 허가 신호(W400A) 이상,Optic PC의 W4000 ALIVE와 W400A 원시값 101을 확인한 후 ALARM RESET 및 AUTO 전환을 하십시오.,
