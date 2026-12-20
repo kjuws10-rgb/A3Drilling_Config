@@ -55,9 +55,9 @@ OPTION,POWERMETER,TPM_OPERATION_TIMEOUT_MS,PowerMeasure Operation Timeout,INT,ms
 OPTION,RUNOPTION,RUNOPTION_ZERO_DEFENCE_USE,0선방어,BOOL,,1,1,0,0,1,0=OFF; 1=ON; Main Run Option 변경 시 즉시 저장
 OPTION,RUNOPTION,RUNOPTION_CURRENT_GROUP,0선방어 Current Group,INT,,1,1,1,1,4,현재 그룹 1~4; INIT은 1로 저장; 전체 그룹은 Recipe에서 계산하며 저장하지 않음; Recipe 전체 그룹보다 크면 해당 범위로 조정
 OPTION,RUNOPTION,RUNOPTION_FOLLOWUP_USE,후속 1줄검사,BOOL,,1,1,0,0,1,0=OFF; 1=ON
-OPTION,RUNOPTION,RUNOPTION_DISTORTION_GROUP0_USE,Distortion Key Group 0,BOOL,,1,1,0,0,1,0=미선택; 1=선택; Group 0는 독립 선택; Main Run Option 변경 시 즉시 저장; Stage Y 측정 위치는 Motor-ALIGN의 DK0_STAGE_Y_POSITION
-OPTION,RUNOPTION,RUNOPTION_DISTORTION_GROUP1_USE,Distortion Key Group 1,BOOL,,1,1,0,0,1,0=미선택; 1=선택; Group 1는 독립 선택; Main Run Option 변경 시 즉시 저장; Stage Y 측정 위치는 Motor-ALIGN의 DK1_STAGE_Y_POSITION
-OPTION,RUNOPTION,RUNOPTION_DISTORTION_GROUP2_USE,Distortion Key Group 2,BOOL,,1,1,0,0,1,0=미선택; 1=선택; Group 2는 독립 선택; Main Run Option 변경 시 즉시 저장; Stage Y 측정 위치는 Motor-ALIGN의 DK2_STAGE_Y_POSITION
+OPTION,RUNOPTION,RUNOPTION_DISTORTION_GROUP3_USE,Distortion Index 3,BOOL,,1,1,0,0,1,Index 3 (DK1/DK2) · Gate→Rear 3→2→1 · 0=미선택 / 1=선택. Stage Y 위치는 MOTOR > ALIGN의 DK3_STAGE_Y_POSITION에서 설정합니다.
+OPTION,RUNOPTION,RUNOPTION_DISTORTION_GROUP2_USE,Distortion Index 2,BOOL,,1,1,0,0,1,Index 2 (DK3/DK4) · Gate→Rear 3→2→1 · 0=미선택 / 1=선택. Stage Y 위치는 MOTOR > ALIGN의 DK2_STAGE_Y_POSITION에서 설정합니다.
+OPTION,RUNOPTION,RUNOPTION_DISTORTION_GROUP1_USE,Distortion Index 1,BOOL,,1,1,0,0,1,Index 1 (DK5/DK6) · Gate→Rear 3→2→1 · 0=미선택 / 1=선택. Stage Y 위치는 MOTOR > ALIGN의 DK1_STAGE_Y_POSITION에서 설정합니다.
 OPTION,RUNOPTION,RUNOPTION_REVIEW_METHOD,Review Method,INT,,1,1,1,0,1,저장값 0=PtoP; 1=IOF
 OPTION,RUNOPTION,RUNOPTION_REVIEW_LINE,Review Line,INT,,1,1,0,0,3,저장값 0=1줄; 1=3줄; 2=5줄; 3=7줄; 실제 검사 라인 수와 저장값이 다름
 OPTION,RUNOPTION,RUNOPTION_REVIEW_IMMEDIATE_RETRY,Review Immediate Retry,BOOL,,1,1,0,0,1,0=OFF; 1=ON; 허용오차 초과 포함 모든 NG 즉시 재검사
@@ -123,9 +123,9 @@ IO,INPUT,InputStableTime,Input Stable Time,INT,ms,1,1,20,0,10000,입력 안정�
 MOTOR,REVIEW,REVIEW_X_SPEED,Review X Speed,DOUBLE,mm/sec,1,1,200,0.001,5000,Review X 이동 속도 및 0선방어 이동시간 검증
 MOTOR,REVIEW,REVIEW_X_ACC,Review X Acc,DOUBLE,mm/sec²,1,1,150,0.001,10000,Review X 가속도와 감속도 및 0선방어 이동시간 검증
 MOTOR,STAGE,STAGE_START_POS_Y,Stage Start Pos Y,DOUBLE,mm,1,1,0.000,-10000,10000,스캔 공정 전 스테이지 시작 Y 위치
-MOTOR,ALIGN,DK0_STAGE_Y_POSITION,DK0 Stage Y Position,DOUBLE,mm,1,1,2000,-10000,10000,Distortion Group 0(DK1/DK2) Stage Y 엔코더 위치(mm); AK2/AK4 촬영 위치=0; Stage +방향으로 Group2→1→0→AK1/AK3; 보간 설계 Y=Glass Height-AK Margin Y-본 값; 자동 측정 조건과 공통 사용
-MOTOR,ALIGN,DK1_STAGE_Y_POSITION,DK1 Stage Y Position,DOUBLE,mm,1,1,1500,-10000,10000,Distortion Group 1(DK3/DK4) Stage Y 엔코더 위치(mm); AK2/AK4 촬영 위치=0; Stage +방향으로 Group2→1→0→AK1/AK3; 보간 설계 Y=Glass Height-AK Margin Y-본 값; 자동 측정 조건과 공통 사용
-MOTOR,ALIGN,DK2_STAGE_Y_POSITION,DK2 Stage Y Position,DOUBLE,mm,1,1,1000,-10000,10000,Distortion Group 2(DK5/DK6) Stage Y 엔코더 위치(mm); AK2/AK4 촬영 위치=0; Stage +방향으로 Group2→1→0→AK1/AK3; 보간 설계 Y=Glass Height-AK Margin Y-본 값; 자동 측정 조건과 공통 사용
+MOTOR,ALIGN,DK3_STAGE_Y_POSITION,Index 3 Stage Y Position,DOUBLE,mm,1,1,2000,-10000,10000,Index 3 (DK1/DK2) · Gate→Rear 3→2→1 · AK2/AK4 촬영 위치가 Stage Y=0입니다. 설계 Y=Glass Height-AK Margin Y-Stage Y
+MOTOR,ALIGN,DK2_STAGE_Y_POSITION,Index 2 Stage Y Position,DOUBLE,mm,1,1,1500,-10000,10000,Index 2 (DK3/DK4) · Gate→Rear 3→2→1 · AK2/AK4 촬영 위치가 Stage Y=0입니다. 설계 Y=Glass Height-AK Margin Y-Stage Y
+MOTOR,ALIGN,DK1_STAGE_Y_POSITION,Index 1 Stage Y Position,DOUBLE,mm,1,1,1000,-10000,10000,Index 1 (DK5/DK6) · Gate→Rear 3→2→1 · AK2/AK4 촬영 위치가 Stage Y=0입니다. 설계 Y=Glass Height-AK Margin Y-Stage Y
 MOTOR,AXIS,MoveTimeout,Move Timeout,INT,ms,1,1,10000,100,120000,축 이동 타임아웃
 OPTION,SCANNER,SCAN_ENCODER_SCALE,Scan Encoder Scale,DOUBLE,count/mm,1,1,16000,1,1000000,Automation1 공정 스크립트 wait에 사용하는 스테이지 엔코더 스케일
 OPTION,SCANNER,SCAN_ENCODER_FEEDBACK_FLIP,Scan Encoder Feedback Flip,BOOL,,1,1,OFF,0,1,Automation1 보조 피드백 wait 값 반전 여부
