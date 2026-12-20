@@ -104,6 +104,14 @@ OPTION,REVIEW_LEVEL4_COLOR,#EF4444
 OPTION,Align_Camera_Resolution,0.0008625
 OPTION,ALIGN_OFFSET_SCALE,100
 OPTION,Wapage_AlignBase_Tolerance,0.05
+OPTION,Wapage_AlignBase_Tolerance_CAM1_X,0.05
+OPTION,Wapage_AlignBase_Tolerance_CAM1_Y,0.05
+OPTION,Wapage_AlignBase_Tolerance_CAM2_X,0.05
+OPTION,Wapage_AlignBase_Tolerance_CAM2_Y,0.05
+OPTION,Wapage_AlignBase_Tolerance_CAM3_X,0.05
+OPTION,Wapage_AlignBase_Tolerance_CAM3_Y,0.05
+OPTION,Wapage_AlignBase_Tolerance_CAM4_X,0.05
+OPTION,Wapage_AlignBase_Tolerance_CAM4_Y,0.05
 OPTION,PROCESS_WAPAGE_USED,OFF
 OPTION,PROCESS_WAPAGE_CAM1_USED,ON
 OPTION,PROCESS_WAPAGE_CAM2_USED,ON

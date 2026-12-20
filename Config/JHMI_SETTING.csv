@@ -101,9 +101,17 @@ OPTION,REVIEW,REVIEW_LEVEL1_COLOR,Review Level 1 Color,STRING,color,1,1,#22C55E,
 OPTION,REVIEW,REVIEW_LEVEL2_COLOR,Review Level 2 Color,STRING,color,1,1,#84CC16,0,0,Review Level 2 표시 색상 (#RRGGBB)
 OPTION,REVIEW,REVIEW_LEVEL3_COLOR,Review Level 3 Color,STRING,color,1,1,#F59E0B,0,0,Review Level 3 표시 색상 (#RRGGBB)
 OPTION,REVIEW,REVIEW_LEVEL4_COLOR,Review Level 4 Color,STRING,color,1,1,#EF4444,0,0,Review Level 4 표시 색상 (#RRGGBB)
-OPTION,ALIGN,Align_Camera_Resolution,Align_Camera_Resolution,DOUBLE,mm/pixel,1,1,0.00345,0,0,얼라인 카메라 1 pixel당 길이(mm); 기본 0.00345 mm/pixel; 허용범위(pixel)=Wapage_AlignBase_Tolerance(mm) / 이 값; 양의 유한값만 저장
+OPTION,ALIGN,Align_Camera_Resolution,Align_Camera_Resolution,DOUBLE,mm/pixel,1,1,0.00345,0,0,CAM별 X/Y 허용범위(mm)를 이 분해능(mm/pixel)으로 나누어 pixel로 환산합니다.
 OPTION,ALIGN,ALIGN_OFFSET_SCALE,Align Offset Scale,INT,%,1,1,100,0,2147483647,가공 좌표 생성 시 저장된 Align Offset에 적용할 비율; 0%=미적용; 100%=원래 값; 200%=2배; 저장값과 설계 Masking/Chess 판정은 변경하지 않음
-OPTION,ALIGN,Wapage_AlignBase_Tolerance,Wapage_AlignBase_Tolerance,DOUBLE,mm,1,1,0.1,0,0,Wapage Align Base 허용범위(mm); 0 이상; MELSEC 기록 시 Align_Camera_Resolution(mm/pixel)으로 나누어 pixel로 환산; 실제 신호 연결은 추후 작업
+OPTION,ALIGN,Wapage_AlignBase_Tolerance,Wapage_AlignBase_Tolerance,DOUBLE,mm,0,1,0.1,0,0,이전 버전의 공통값입니다. 개별 설정이 없는 축에만 적용됩니다.
+OPTION,ALIGN,Wapage_AlignBase_Tolerance_CAM1_X,Warpage CAM1 Range X,DOUBLE,mm,1,1,0.1,0,0,CAM1 X축 허용범위입니다. 0 이상의 값을 mm로 입력합니다.
+OPTION,ALIGN,Wapage_AlignBase_Tolerance_CAM1_Y,Warpage CAM1 Range Y,DOUBLE,mm,1,1,0.1,0,0,CAM1 Y축 허용범위입니다. 0 이상의 값을 mm로 입력합니다.
+OPTION,ALIGN,Wapage_AlignBase_Tolerance_CAM2_X,Warpage CAM2 Range X,DOUBLE,mm,1,1,0.1,0,0,CAM2 X축 허용범위입니다. 0 이상의 값을 mm로 입력합니다.
+OPTION,ALIGN,Wapage_AlignBase_Tolerance_CAM2_Y,Warpage CAM2 Range Y,DOUBLE,mm,1,1,0.1,0,0,CAM2 Y축 허용범위입니다. 0 이상의 값을 mm로 입력합니다.
+OPTION,ALIGN,Wapage_AlignBase_Tolerance_CAM3_X,Warpage CAM3 Range X,DOUBLE,mm,1,1,0.1,0,0,CAM3 X축 허용범위입니다. 0 이상의 값을 mm로 입력합니다.
+OPTION,ALIGN,Wapage_AlignBase_Tolerance_CAM3_Y,Warpage CAM3 Range Y,DOUBLE,mm,1,1,0.1,0,0,CAM3 Y축 허용범위입니다. 0 이상의 값을 mm로 입력합니다.
+OPTION,ALIGN,Wapage_AlignBase_Tolerance_CAM4_X,Warpage CAM4 Range X,DOUBLE,mm,1,1,0.1,0,0,CAM4 X축 허용범위입니다. 0 이상의 값을 mm로 입력합니다.
+OPTION,ALIGN,Wapage_AlignBase_Tolerance_CAM4_Y,Warpage CAM4 Range Y,DOUBLE,mm,1,1,0.1,0,0,CAM4 Y축 허용범위입니다. 0 이상의 값을 mm로 입력합니다.
 OPTION,ALIGN,PROCESS_WAPAGE_USED,Wapage Use,BOOL,,1,1,OFF,0,1,Wapage 측정 사용 여부. 카메라 선택은 Correction의 Wapage Set에서 저장합니다.
 OPTION,ALIGN,PROCESS_WAPAGE_CAM1_USED,Wapage CAM1 Use,BOOL,,0,1,ON,0,1,Wapage CAM1 측정 선택
 OPTION,ALIGN,PROCESS_WAPAGE_CAM2_USED,Wapage CAM2 Use,BOOL,,0,1,ON,0,1,Wapage CAM2 측정 선택
