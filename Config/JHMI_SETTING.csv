@@ -119,6 +119,7 @@ OPTION,ALIGN,PROCESS_WAPAGE_CAM3_USED,Wapage CAM3 Use,BOOL,,0,1,ON,0,1,Wapage CA
 OPTION,ALIGN,PROCESS_WAPAGE_CAM4_USED,Wapage CAM4 Use,BOOL,,0,1,ON,0,1,Wapage CAM4 측정 선택
 OPTION,ALIGN,AK_MARGIN_X,AK Margin X,DOUBLE,mm,1,1,15.5,0,3000,Glass X edge에서 Align Key 중심까지의 공통 설계 거리; 모든 Recipe에 동일 적용
 OPTION,ALIGN,AK_MARGIN_Y,AK Margin Y,DOUBLE,mm,1,1,15.5,0,3000,Glass Y edge에서 Align Key 중심까지의 공통 설계 거리; 모든 Recipe에 동일 적용
+OPTION,ALIGN,DISTORTION_MODE,Distortion Mode,INT,,1,1,1,1,2,1 = IPS (mm) 기본값 / 2 = SDC (pixel) 설정 전용. SDC 보정 알고리즘은 아직 지원하지 않습니다.
 OPTION,INTERLOCK,SCANNER_TEMP_LIMIT,Scanner Temp Limit,DOUBLE,°C,1,1,1000,0,1000,스캐너 Galvo Temp 인터락 상한값 (섭씨)
 OPTION,INTERLOCK,DOE_Z_TOLERANCE,DOE Z Tolerance,DOUBLE,mm,1,1,0,0,1000,Recipe값 대비 +- 허용오차
 OPTION,ALIGN,ALIGN_OFFSET_TOLERANCE,Align Offset Tolerance,DOUBLE,mm,1,1,0.5,0,100000,Align Offset X 또는 Y의 절댓값 초과 시 Shot 전체 제외 여부 확인; 제외 Shot의 기존 X/Y 유지; 소수 셋째 자리 기준
