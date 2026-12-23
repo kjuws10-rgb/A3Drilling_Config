@@ -141,7 +141,6 @@ MOTOR,ALIGN,DK3_STAGE_Y_POSITION,Index 3 Stage Y Position,DOUBLE,mm,0,1,2000,-10
 MOTOR,ALIGN,DK2_STAGE_Y_POSITION,Index 2 Stage Y Position,DOUBLE,mm,0,1,1500,-10000,10000,중앙 Index 2 (DK3/DK4) / POS2 구버전 Stage Y 보관용. 현재 측정과 보간에는 레시피의 AK1 기준 DISTORTION_PAIR2_Y를 사용합니다.
 MOTOR,ALIGN,DK1_STAGE_Y_POSITION,Index 1 Stage Y Position,DOUBLE,mm,0,1,1000,-10000,10000,Rear Index 1 (DK1/DK2) / POS1 구버전 Stage Y 보관용. 현재 측정과 보간에는 레시피의 AK1 기준 DISTORTION_PAIR1_Y를 사용합니다.
 MOTOR,AXIS,MoveTimeout,Move Timeout,INT,ms,1,1,10000,100,120000,축 이동 타임아웃
-OPTION,SCANNER,SCAN_ENCODER_SCALE,Scan Encoder Scale,DOUBLE,count/mm,1,1,16000,1,1000000,Automation1 공정 스크립트 wait에 사용하는 스테이지 엔코더 스케일
 OPTION,SCANNER,MOF_ZERO_TOLERANCE_COUNT,MOF Zero Tolerance,INT,count,1,1,5,0,5,MOF 가공 전 초기화 후 허용할 축별 잔류 카운트의 절댓값입니다. 5는 -5~+5 허용. 0은 정확히 0만 허용.
 OPTION,SCANNER,SCAN_ENCODER_FEEDBACK_FLIP,Scan Encoder Feedback Flip,BOOL,,1,1,ON,0,1,Automation1 보조 피드백 wait 값 반전 여부
 OPTION,SCANNER,SCAN_START_JUMP_STEP,Scan Start Jump Step,DOUBLE,mm,1,1,5,0.001,1000,첫 가공 포인트 전 스캐너 점프 간격

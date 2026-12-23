@@ -127,7 +127,6 @@ MOTOR,ALIGN,DK3_STAGE_Y_POSITION,Index 3 Stage Y Position,DOUBLE,mm,1,1,2000,-10
 MOTOR,ALIGN,DK2_STAGE_Y_POSITION,Index 2 Stage Y Position,DOUBLE,mm,1,1,1500,-10000,10000,Index 2 (DK3/DK4) · 중앙 POS2 · Rear→Gate 1→2→3 · AK2/AK4 촬영 위치가 Stage Y=0입니다. 설계 Y=Glass Height-AK Margin Y-Stage Y
 MOTOR,ALIGN,DK1_STAGE_Y_POSITION,Index 1 Stage Y Position,DOUBLE,mm,1,1,1000,-10000,10000,Index 1 (DK1/DK2) · Rear POS1 · Rear→Gate 1→2→3 · AK2/AK4 촬영 위치가 Stage Y=0입니다. 설계 Y=Glass Height-AK Margin Y-Stage Y
 MOTOR,AXIS,MoveTimeout,Move Timeout,INT,ms,1,1,10000,100,120000,축 이동 타임아웃
-OPTION,SCANNER,SCAN_ENCODER_SCALE,Scan Encoder Scale,DOUBLE,count/mm,1,1,16000,1,1000000,Automation1 공정 스크립트 wait에 사용하는 스테이지 엔코더 스케일
 OPTION,SCANNER,SCAN_ENCODER_FEEDBACK_FLIP,Scan Encoder Feedback Flip,BOOL,,1,1,OFF,0,1,Automation1 보조 피드백 wait 값 반전 여부
 OPTION,SCANNER,SCAN_START_JUMP_STEP,Scan Start Jump Step,DOUBLE,mm,1,1,5,0.001,1000,첫 가공 포인트 전 스캐너 점프 간격
 OPTION,SCANNER,SCAN_LINE_PRE_APPROACH_USE,Scan Line Pre Approach Use,BOOL,,1,1,OFF,0,1,각 가공 라인의 첫 샷 전 정방향 진입용 사전 점프 사용 여부
