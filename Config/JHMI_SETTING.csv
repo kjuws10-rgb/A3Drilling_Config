@@ -289,6 +289,7 @@ OPTION,SCANNER,H07_DOE_EXIST,H07 DOE Exist,BOOL,,1,1,ON,0,1,H07 4x4 DOE 장착 �
 OPTION,SCANNER,H08_SCAN_FIELD_HEIGHT_Y,H08 Scan Field Height Y,DOUBLE,mm,1,1,55,0.00001,10000,H08 스캐너 전체 높이; 중심 기준 ±설정값/2; 기본 55 mm = ±27.5 mm
 OPTION,SCANNER,H08_DOE_ROTATION_ANGLE,H08 DOE 회전 각도,DOUBLE,deg,1,1,0,-360,360,H08 설계 기준 16빔 DOE 배열 회전 각도; 기본 0 deg
 OPTION,SCANNER,H08_DOE_EXIST,H08 DOE Exist,BOOL,,1,1,ON,0,1,H08 4x4 DOE 장착 여부; OFF여도 일반 가공은 Shot Group당 1회 발진; Default Offset 검사만 중앙 1점 측정
+OPTION,TEST,PTW_MANUAL_EMISSION_EXCEPTION_USE,PTW Manual Emission Exception,BOOL,,1,1,OFF,0,1,기본 OFF · ON은 보호윈도우가 없을 때 수동 작업별 경고 확인 후 해당 작업만 허용합니다. AUTO 출사 및 통신 이상은 예외 불가
 OPTION,TEST,AUTORUN_MOF_LASER_ON_OFF,AutoRun Mof Laser ON OFF,BOOL,,1,1,OFF,0,1,평가기간 오토런 내 Mof시 Laser ON 여부 ( ON = LASER ON / OFF - LASER OFF)
 OPTION,TEST,MANUAL_MOF_SHIFT_OFFSET_RANGE,Manual MOF Shift Offset Range,DOUBLE,mm,1,1,10,0,1.7976931348623157E+308,Manual MOF 동작시 사용할 Shift Offset의 최대 범위 (+-)
 MOTOR,AXIS,AXIS_POS_MIN,Axis Pos Min,DOUBLE,mm,1,1,0,-10000,10000,모든 축 공통: Set Pos 기준 하한 공차(mm); 하한=Set Pos-Min; Min과 Max가 모두 0 이하이면 범위 검사 비활성
